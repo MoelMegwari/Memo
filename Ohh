@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نظام تشخيص المحاصيل V3.1</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background-color: #f4f4f4; color: #333; }
+        header { background: #4CAF50; color: white; padding: 20px; text-align: center; }
+        section { margin: 20px 0; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h2 { color: #4CAF50; }
+        ul { list-style-type: disc; padding-right: 20px; }
+        .dashboard { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: #e8f5e8; padding: 15px; border-radius: 5px; }
+        footer { text-align: center; margin-top: 40px; color: #666; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>نظام تشخيص المحاصيل والماشية V3.1</h1>
+        <p>محمد يونس - Al VetCrop System</p>
+    </header>
+
+    <section>
+        <h2>ملخص الأمراض في آخر 24 ساعة</h2>
+        <div class="dashboard">
+            <div class="card">
+                <h3>المحاصيل</h3>
+                <ul>
+                    <li>عفن الرمادي على الفراولة (عالي الخطورة)</li>
+                    <li>العفن البودري على العنب (متوسط)</li>
+                    <li>سرطان الحمضيات (منخفض)</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>الماشية</h3>
+                <ul>
+                    <li>مرض الجهاز التنفسي البقري (شديد)</li>
+                    <li>التهاب الضرع (متوسط)</li>
+                    <li>التهاب الجلد الرقمي (منخفض)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>تقرير محاصيل محددة</h2>
+        <div class="dashboard">
+            <div class="card">
+                <h3>الفراولة</h3>
+                <p>عفن رمادي حرج (ثقة 96%) - طبق مبيد فطري فوراً</p>
+                <p>نضج كامل 88%، حجم 32 مم، سكر 8.5 Brix</p>
+            </div>
+            <div class="card">
+                <h3>العنب</h3>
+                <p>عفن بودري متوسط (ثقة 93%)</p>
+                <p>نضج 85%، حجم حبة 19 مم، سكر 17.8 Brix</p>
+            </div>
+            <div class="card">
+                <h3>الحمضيات</h3>
+                <p>سرطان حرج (ثقة 95%)</p>
+                <p>نضج كامل 90%، قطر 78 مم، عصارة 45%</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>التقنيات المستخدمة</h2>
+        <ul>
+            <li>كشف الكائنات: YOLOv8, Mask R-CNN, Faster R-CNN</li>
+            <li>تحليل طيفي: NIR, XGBoost</li>
+            <li>حساسات: NPK, EC, pH, رطوبة</li>
+            <li>خرائط: GPS, Google Maps, Heatmaps</li>
+            <li>واقع معزز: AR للكشف</li>
+            <li>قاعدة بيانات: SQLite</li>
+        </ul>[file:1]
+    </section>
+
+    <footer>
+        <p>للاستفسارات: 01283519714 | <a href="https://megwari.my.canva.site">الداشبورد</a></p>
+    </footer>
+</body>
+</html>
